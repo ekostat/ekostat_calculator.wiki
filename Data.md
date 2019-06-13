@@ -68,3 +68,7 @@ Currently most information about coulms for the different datatypes is read from
 | internal  | in source   | description
 |----|-----|---|
 |SAMPLE_ID | SHARKID_MD5 | unique id for each sample from shark|
+
+## Data from SCM (SMHI coastal zone model)
+
+## Satellite data
