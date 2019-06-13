@@ -21,16 +21,31 @@ In all_data.txt
 | WATER_BODY_NAME | WATERBODY NAME | string |   |   |
 | WATER_TYPE_AREA_NAME | TYPE AREA NAME | string |   |   |
 | WATER_TYPE_AREA_NO | Water type number (1-25)     | string |   |   |
-| WATER_TYPE_AREA_suffix | Water type suffix (s,n)     | string |   | now get from mapping.py Waterbody.add_type_area_no_and_suffix()  |
-| WATER_TYPE_AREA_code | Water type number (number_suffix)     | string |   |   |
+| WATER_TYPE_AREA_suffix | Water type suffix (s,n)     | string |   | [now get from waterbody ID](https://github.com/ekostat/ekostat_calculator/blob/b752642ac660352d59dc75e76e2fbb5b71dbbd2c/core/mapping.py#L452) |
+| WATER_TYPE_AREA_code | Water type number (number_suffix)     | string |   |   [now get from waterbody ID](https://github.com/ekostat/ekostat_calculator/blob/b752642ac660352d59dc75e76e2fbb5b71dbbd2c/core/mapping.py#L452) |
 | WATER_DISTRICT_NAME  | Water district name | string |   |   |
 | WATER_DISTRICT_CODE  | Water district code | string |   |   |
+| SAMPLE_ID | unique sample id | string | |can be different formats depending in datatype |
 
 ## Data from sharkweb
 Downloaded from https://sharkweb.smhi.se/ with Rubrikrad "Internt namn"
 From four different datatypes
 
-### Phytoplankton
+### Phytoplankton 
+| internal  | in source   | description
+|----|-----|---|
+|SAMPLE_ID | SHARKID_MD5 | unique id for each sample from shark|
+
 ### Chlorophyll
+
+| internal  | in source   | description
+|----|-----|---|
+|SAMPLE_ID | SHARKID_MD5 | unique id for each sample from shark|
+
 ### PhysicalChemical
+
 ### Zoobenthos
+
+| internal  | in source   | description
+|----|-----|---|
+|SAMPLE_ID | SHARKID_MD5 | unique id for each sample from shark|
