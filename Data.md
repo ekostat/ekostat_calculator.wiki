@@ -19,13 +19,13 @@ In all_data.txt
 | MONTH           | Month          | int    |   |   |
 | VISS_EU_CD      | OLD WATERBODY ID    | string |   |   |
 | WATER_BODY_NAME | WATERBODY NAME | string |   |   |
-| WATER_TYPE_AREA_NAME | TYPE AREA NAME | string |   |   |
-| WATER_TYPE_AREA_NO | Water type number (1-25)     | string |   |   |
-| WATER_TYPE_AREA_suffix | Water type suffix (s,n)     | string |   | [now get from waterbody ID](https://github.com/ekostat/ekostat_calculator/blob/b752642ac660352d59dc75e76e2fbb5b71dbbd2c/core/mapping.py#L452) |
-| WATER_TYPE_AREA_code | Water type number (number_suffix)     | string |   |   [now get from waterbody ID](https://github.com/ekostat/ekostat_calculator/blob/b752642ac660352d59dc75e76e2fbb5b71dbbd2c/core/mapping.py#L452) |
+| WATER_TYPE_AREA | TYPE AREA NAME | string |   |   |
+| WATER_TYPE_AREA_NO | Water type number (1-25)     | string |   |  not in current version |
+| WATER_TYPE_AREA_suffix | Water type suffix (s,n)     | string |   | not in current version [now get from waterbody ID](https://github.com/ekostat/ekostat_calculator/blob/b752642ac660352d59dc75e76e2fbb5b71dbbd2c/core/mapping.py#L452) |
+| WATER_TYPE_AREA_code | Water type number (number_suffix)     | string |   | not in current version [now get from waterbody ID](https://github.com/ekostat/ekostat_calculator/blob/b752642ac660352d59dc75e76e2fbb5b71dbbd2c/core/mapping.py#L452) |
 | WATER_DISTRICT_NAME  | Water district name | string |   |   |
 | WATER_DISTRICT_CODE  | Water district code | string |   |   |
-| SAMPLE_ID | unique sample id | string | |can be different formats depending in datatype |
+| SAMPLE_ID | unique sample id | string | |can be different formats depending in datatype [example](https://github.com/ekostat/ekostat_calculator/blob/b752642ac660352d59dc75e76e2fbb5b71dbbd2c/core/data_handlers.py#L180) |
 
 ## Data from sharkweb
 Downloaded from https://sharkweb.smhi.se/ with Rubrikrad "Internt namn"
