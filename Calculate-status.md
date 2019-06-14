@@ -2,7 +2,7 @@
 
 ## Data
 
-Download data from [sharkweb](https://sharkweb.smhi.se/) for the datatypes you are interested in. 
+Download data from [sharkweb](https://sharkweb.smhi.se/) for the datatypes you are interested in. Use column names "Internt namn". Download with . as decimal character (default is ,).
 
 ## Create workspace and subset
 
