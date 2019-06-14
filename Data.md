@@ -1,7 +1,9 @@
-# Information about data sources
+# Data source specification
+
+This page describes the data source that is used for the calculator to do waterbody classifications.
 
 ## General
-Required columns and format for all datasources and datatypes.
+Required columns and format for all data sources and datatypes.
 
 In rawdata
 
