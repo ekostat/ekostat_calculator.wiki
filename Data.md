@@ -13,7 +13,7 @@ In rawdata
 |STATN	| station_name |Station |	string| upper case|
 | LATIT_DD        | sample_latitude_dd  |  latitude in decimal degrees |   ||
 | LONGI_DD        | sample_longitude_dd  |  longitude in decimal degress |   ||
-| SHIPC|  platform_code |   |   ||
+| SHIPC|  platform_code |   | string ||
 |MS_CD	| location_svar_sea_area_code | waterbody ID	| string|
 
 In all_data.txt
