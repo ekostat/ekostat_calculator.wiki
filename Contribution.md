@@ -26,7 +26,7 @@ To contribute to project follow these steps:
         git fetch upstream
         git rebase upstream/master
 
-2. Create a working branch for your specific contribution
+2. Create a working branch for your specific contribution from the updated master
 
         git checkout -b my_new_contrib_branch
 
