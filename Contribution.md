@@ -34,7 +34,8 @@ To contribute to project follow these steps:
 
 4. When you are done with your change you should:
 
-   a. rebase your changes ontop on upstream master to solve conflicts
+   a. rebase your branch to get your changes on top of upstream master to solve potential conflicts
+      that have occurred due to diversion
 
         git fetch upstream
         git rebase upstream/master
