@@ -44,6 +44,6 @@ To contribute to project follow these steps:
 
         git push
 
-5. Login to your github account / fork and create the suggested pull request
+5. Login to your github account and go into your fork, you will be prompted with a suggestion to create a pull request of your newly pushed branch.
 
 
